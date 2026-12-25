@@ -1,0 +1,17 @@
+{
+  "name": "social-media-skills",
+  "owner": {
+    "name": "yaswanthkumarp21"
+  },
+  "description": "Standalone Claude skills for social media; install any one on its own",
+  "plugins": [
+    {
+      "name": "instagram-brand-kit",
+      "source": {
+        "source": "github",
+        "repo": "yaswanthkumarp21/instagram-brand-kit"
+      },
+      "description": "Claude skill that studies a brand's Instagram in your own Chrome and writes persona, audience, ads and profile audit files"
+    }
+  ]
+}
